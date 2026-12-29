@@ -1,0 +1,16 @@
+time-reminder
+
+This product is licensed under the Apache License, Version 2.0.
+
+Third-party components and assets:
+
+- voices/warm: time-announcement clips generated with
+  Qwen3-TTS-12Hz-1.7B-VoiceDesign (original synthetic voice from a text
+  description) and cloned with Qwen3-TTS-12Hz-0.6B-Base; both models are
+  Apache License 2.0, Qwen team. No preset speaker is used.
+- Windows and Windows PowerShell: provided by the operating system.
+  Not included.
+
+tools/design_voice.py and tools/generate_voices.py require the qwen-tts
+package and Qwen3-TTS models at generation time only; neither is included in
+this repository.

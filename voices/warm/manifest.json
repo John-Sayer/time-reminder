@@ -1,0 +1,770 @@
+{
+  "0000.wav": {
+    "text": "现在是凌晨零点整。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.13,
+    "sha256": "e59d3833322e6901347a70137ec38b3d68af948bbc21362440ed03fc393c632b",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0015.wav": {
+    "text": "现在是凌晨零点十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.448,
+    "sha256": "d63b403cf034dee1107ef08b35f8ca05c6eff39ea560cc856c353d8106a3ffc2",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0030.wav": {
+    "text": "现在是凌晨零点三十分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.24,
+    "sha256": "1f55e01825f822bf5105238be058106a3ce110814583cc485b75aabfdfa6d2c6",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0045.wav": {
+    "text": "现在是凌晨零点四十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.72,
+    "sha256": "d2431ba0324e9d0b8caba377629daf974be8f4ec6ddfd4abcca488eebb9dba0d",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0100.wav": {
+    "text": "现在是凌晨一点整。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 1.792,
+    "sha256": "e2b1bf39aec483a1ff0404b28eae3dfdaf9232cedc052d1334554a8ea1b85449",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0115.wav": {
+    "text": "现在是凌晨一点十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.21,
+    "sha256": "b0027d26811b1d38282050913e4f15216a5c00d63334dce80ff602c7f6218b65",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0130.wav": {
+    "text": "现在是凌晨一点三十分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.16,
+    "sha256": "b38c0e4088570fcd98751fcf9a77e4a21b285ebac76b99dc2bfc6ebefff91349",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0145.wav": {
+    "text": "现在是凌晨一点四十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.615,
+    "sha256": "fae6a1e584a74cda6decffd0ef9b2fc1a628023060b616a18cc7ebd4b209e99a",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0200.wav": {
+    "text": "现在是凌晨二点整。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.047,
+    "sha256": "416e7dbe3c5788a50944594b1dec7f2d4b9af27ada3f4478247f9009819ff794",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0215.wav": {
+    "text": "现在是凌晨二点十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.629,
+    "sha256": "3530b78553ce04c388c318f07347642f94abb0bb7603b773509cb4f1e02b939e",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0230.wav": {
+    "text": "现在是凌晨二点三十分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.24,
+    "sha256": "83fc79918d41f01b11b8d2dc1966de40ff8279e44aa28f983c2db6a7569f3cca",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0245.wav": {
+    "text": "现在是凌晨二点四十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.86,
+    "sha256": "f035a74de364bbe68c66707b5752606e6a83280e8075571976fdb55170e21d12",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0300.wav": {
+    "text": "现在是凌晨三点整。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.125,
+    "sha256": "26b1a32118d302cb41cdba76d49e928629b1e15c081093bf703682801481e9cd",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0315.wav": {
+    "text": "现在是凌晨三点十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.48,
+    "sha256": "9e8993101e6d52d7b29b6c75c0bf38e7700c9200bc2eedcc4c9a98cc59344ca6",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0330.wav": {
+    "text": "现在是凌晨三点三十分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.38,
+    "sha256": "568a39de559d95a4c3b098877270188ac8eb289e8923d68edd8e8e925cabe4be",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0345.wav": {
+    "text": "现在是凌晨三点四十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.843,
+    "sha256": "e4416142e39e4bcf27fc67daff102dae6d5f004210e3d377c1fdfdf686f63cb6",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0400.wav": {
+    "text": "现在是凌晨四点整。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.027,
+    "sha256": "cfcadf739314bdc6132a892b2edf433b03dabd7c4682a3ab1b4e24aae65fd590",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0415.wav": {
+    "text": "现在是凌晨四点十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 3.545,
+    "sha256": "ee1e1c5759df2a91724480f0a7a660788818332f93db000ddbe7d08876bdb8ba",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0430.wav": {
+    "text": "现在是凌晨四点三十分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.237,
+    "sha256": "49307fe95ea281c9633a35846efd479e229bbd6c9464444d2a659fe84e7d6ba7",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0445.wav": {
+    "text": "现在是凌晨四点四十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.717,
+    "sha256": "64a9a22ed608b18c688d74296a47454e92a6968d98a97eeac295fb086f34f96e",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0500.wav": {
+    "text": "现在是凌晨五点整。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 1.997,
+    "sha256": "74a767021f9e0a7b6edc1a7718d6fe2550575d161e1562de8c90b4dd487c9193",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0515.wav": {
+    "text": "现在是凌晨五点十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.979,
+    "sha256": "57d6f36ab8ea0d147e02cf13629fccc9fe6a3b88046b81c0763b1732a253abbb",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0530.wav": {
+    "text": "现在是凌晨五点三十分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.518,
+    "sha256": "029c8f3982742e92c7ebc5f0019a5eb5742c8be4b01bda4b61de1120bc54a77b",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0545.wav": {
+    "text": "现在是凌晨五点四十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.544,
+    "sha256": "3155205146aa4bfb313ef828571dcd5eda2f7125d6e9d6e44ee0e1b0ef5600fa",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0600.wav": {
+    "text": "现在是早上六点整。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 1.768,
+    "sha256": "a6b87546dcec1201d10322aeb81fb29f5180c11bd51eda753c6a42ff3b51bf79",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0615.wav": {
+    "text": "现在是早上六点十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 3.439,
+    "sha256": "41f6b9261d5cca7f44f7c82e0ebfe69e65a799557fdfc0a944d5a1d5efbc6ac4",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0630.wav": {
+    "text": "现在是早上六点三十分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.675,
+    "sha256": "4d20aa52e0e4dfc7e0928722f9530093f1a61f75c16ead6893a75181dcb73093",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0645.wav": {
+    "text": "现在是早上六点四十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 3.065,
+    "sha256": "8388c5576144acee64aa953e5f33ed45c57e10cb403a756db6ee1034ec282f56",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0700.wav": {
+    "text": "现在是早上七点整。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 1.862,
+    "sha256": "9bdf0141d9be9dee73ec9a182f9ca4e6b395c3315a525c3297977db65cd4857e",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0715.wav": {
+    "text": "现在是早上七点十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.56,
+    "sha256": "7983d187ce0de0a4208bab79dab5c29805617de26af3df5b5c5635dbb5ac3625",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0730.wav": {
+    "text": "现在是早上七点三十分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 3.104,
+    "sha256": "7c8e3cfe8316657e4432829885d997e406468d718f31f836cae3d6bbcd0c58c7",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0745.wav": {
+    "text": "现在是早上七点四十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.8,
+    "sha256": "ecf9c62595004abdc1621aca825f64fc2a394f3ce7ab688772481e0b760a6d6c",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0800.wav": {
+    "text": "现在是早上八点整。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 1.777,
+    "sha256": "b88aee294bc7d246704ab811c5053acc41d1f4980f4988e22383ce1e51b6180f",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0815.wav": {
+    "text": "现在是早上八点十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.487,
+    "sha256": "1fdd5e0120357be9320eafd3e9238b2acc06d15a45d1e8749b09f15a06e4e390",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0830.wav": {
+    "text": "现在是早上八点三十分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.812,
+    "sha256": "8a11bb6218bf2997cb73265a8127b2c0fe57e82fa8154d15c567d307d64717ff",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0845.wav": {
+    "text": "现在是早上八点四十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 3.292,
+    "sha256": "fb1bfc428c6e3e3c8ce8e15dbf65a4faa8d2ce293a9d7fb1975d3e997c52d0bb",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0900.wav": {
+    "text": "现在是上午九点整。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.706,
+    "sha256": "180336c048db635b5bd48617ce1e86764cc509e691155c516db60b39e96771a8",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0915.wav": {
+    "text": "现在是上午九点十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 4.094,
+    "sha256": "dcdf4586c4e479688d33e0f4e30df501a92a774d92ae8a552331e970135533cf",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0930.wav": {
+    "text": "现在是上午九点三十分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.169,
+    "sha256": "d13397b9f66a6b3fe097cb4141ddb0f24a352479cbe7f13afcc2fcba6dc306d5",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "0945.wav": {
+    "text": "现在是上午九点四十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.826,
+    "sha256": "d93e0b10a041c42433fac03200e1f26cbf26e1e5f21ebab7a917da1bdce86a02",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1000.wav": {
+    "text": "现在是上午十点整。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.491,
+    "sha256": "0e0f1f169fc8805be43060ae11eaf55dbd0acafede352e770100bc2e03c37343",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1015.wav": {
+    "text": "现在是上午十点十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.8,
+    "sha256": "0a0ad7efa91fb3a001c69555b8f049e3226d3f479752ddbaf63a444d26bc6cfb",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1030.wav": {
+    "text": "现在是上午十点三十分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 3.36,
+    "sha256": "99709540b4a9a2160ce8e1b31b58b5f3d91d90da90bf94be87640a09f8381ac3",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1045.wav": {
+    "text": "现在是上午十点四十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 3.528,
+    "sha256": "5299e4eced9ce8a449fbe37e62f6b00cda6ef0c87d590f5adff5fbc8ef4bb1ec",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1100.wav": {
+    "text": "现在是上午十一点整。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.131,
+    "sha256": "55e950802ebadfa508960750476e776817b4703074de91ecd69222df4b20e326",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1115.wav": {
+    "text": "现在是上午十一点十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.967,
+    "sha256": "afc21135ff19093ed98797490c34b9572e25dcc92ecd740065263ffe9e0115f8",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1130.wav": {
+    "text": "现在是上午十一点三十分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.592,
+    "sha256": "40f205f408493f37f7a35f5ef0bcaa7668bddb971361126357491352c1434bf7",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1145.wav": {
+    "text": "现在是上午十一点四十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.88,
+    "sha256": "c4930b0d0ca06aab551e02f42ac5b9e032be846cb656f58ede1328cb176decfe",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1200.wav": {
+    "text": "现在是中午十二点整。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 1.853,
+    "sha256": "f7a1d39a4f001ed6bec8375bca35624b0e4c7b932e0ad9a0b98a172c28d71676",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1215.wav": {
+    "text": "现在是中午十二点十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.665,
+    "sha256": "fb36d29eb1eb7805bdaa8627222139c5fa39151efbc114de7f6792c8747e3e8c",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1230.wav": {
+    "text": "现在是中午十二点三十分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.765,
+    "sha256": "f12d53aff2f81fd86cdbcb68450a4d0a90410775efab366c409f3168ce152d40",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1245.wav": {
+    "text": "现在是中午十二点四十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 3.423,
+    "sha256": "c46b0035e15f8bc8214c31f68a367a3bcfec41862ee7eed0f1fe17354fb6a232",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1300.wav": {
+    "text": "现在是下午一点整。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.631,
+    "sha256": "54b65d5f06f5a22efadd86c6f11311a30c28a23f5cf4972ad1ea1fe77d098273",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1315.wav": {
+    "text": "现在是下午一点十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.41,
+    "sha256": "797fc10b3125274b17b16cc3151378fa8395b438638a74edfbd3822658145b89",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1330.wav": {
+    "text": "现在是下午一点三十分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.895,
+    "sha256": "449a63b0336fd37700645b58abe439694c08f42d105b8bf819dbc817baea6594",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1345.wav": {
+    "text": "现在是下午一点四十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.315,
+    "sha256": "d548792e8a5b7ac77f0694d3bf29e25d23241b2714ec0a9d40613e594c5dc7bc",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1400.wav": {
+    "text": "现在是下午二点整。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.72,
+    "sha256": "44a68e899c171ea8ab27c5f316f20961580ee435246ae38534862e3a570761ec",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1415.wav": {
+    "text": "现在是下午二点十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.089,
+    "sha256": "6adec01dc10ae18e372c6d91b57fe5f17177f2616f0153f7b3959d8a83b90178",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1430.wav": {
+    "text": "现在是下午二点三十分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.555,
+    "sha256": "4b74871a66a4aaf9e8443b8d295f87ba08c4d5774325d758ed700a8483a898bd",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1445.wav": {
+    "text": "现在是下午二点四十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 3.321,
+    "sha256": "679b006077b98a7e4d3cbbd2a286afa9fd351b58c2d45dc017128956a9fb2f7b",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1500.wav": {
+    "text": "现在是下午三点整。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.08,
+    "sha256": "aefbbc3f59e5548b144cf76a9b87b2ac0c870c4533f4c7af85453d1cf6ac8038",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1515.wav": {
+    "text": "现在是下午三点十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.4,
+    "sha256": "ebf8f626d8167b11d0ebb356bda811f1431b94341e61137743729a7aa27177d6",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1530.wav": {
+    "text": "现在是下午三点三十分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.358,
+    "sha256": "13a0b2ba04134cb9de958e3330893d0ad6aa399f4316bdb812f4d295ede15e33",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1545.wav": {
+    "text": "现在是下午三点四十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.64,
+    "sha256": "f939fefb49663505a796b0c865429ad2468be995e1b1e0632b6748b3bcb03a3c",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1600.wav": {
+    "text": "现在是下午四点整。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 1.943,
+    "sha256": "4917a59f08d126089b51885a6faeb6adb3b6014774150b7f179920333a65fb9a",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1615.wav": {
+    "text": "现在是下午四点十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 3.996,
+    "sha256": "00e2769fb5a47f4156465e503185540b9d12fb092d80ddee338c386f0eeca262",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1630.wav": {
+    "text": "现在是下午四点三十分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.143,
+    "sha256": "b49fb7c4b98d51760bfcf82dfdb743301d3326802dbccf1496032ea9d39c7b36",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1645.wav": {
+    "text": "现在是下午四点四十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 3.387,
+    "sha256": "4c1ad4cab13e153945754b7dbc71b6998db349f50f235b99ba5eacbafc9b183d",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1700.wav": {
+    "text": "现在是下午五点整。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.892,
+    "sha256": "a77a0e5c1d6ab439ae96e46ad2acf3ca4840576870ebf0c5a776d07e9987a1c8",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1715.wav": {
+    "text": "现在是下午五点十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.173,
+    "sha256": "13f5ffef33154882dc3539e5d90fa6e5a8cbcf03e6933a4325be353514a25afb",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1730.wav": {
+    "text": "现在是下午五点三十分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.56,
+    "sha256": "d1be65edc394b1205f773b8f3c26ae05873f5651e2c0ea4a5baa0961b1bfae49",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1745.wav": {
+    "text": "现在是下午五点四十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.422,
+    "sha256": "601d1a1e1562b1a02ea3ff7d85c34c65b6676ab3a161f4dd4ab17d239ec3883e",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1800.wav": {
+    "text": "现在是晚上六点整。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.048,
+    "sha256": "903f5bbd3d08faa9610138d0436a33a7698d51b1a98dbe297cc34f8b28ec51b7",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1815.wav": {
+    "text": "现在是晚上六点十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.329,
+    "sha256": "8b90a0a0a1ae3eed3fa620177aff2826c4255ce0a050935f56229a8620f226cf",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1830.wav": {
+    "text": "现在是晚上六点三十分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.356,
+    "sha256": "e64693d8daa4f7be4f2abb132f530d104e1702646cfa385d6c9c73341a94ee33",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1845.wav": {
+    "text": "现在是晚上六点四十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.536,
+    "sha256": "85f4b5bfae6ba7de80e2b456dc22cec72dc07622e0027c148e61110aa9fd4523",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1900.wav": {
+    "text": "现在是晚上七点整。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 1.833,
+    "sha256": "25380aecd350e52eb75ed35201558eaa5684d329cc9a2cf6244dfbf04684e513",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1915.wav": {
+    "text": "现在是晚上七点十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.365,
+    "sha256": "f5c2424fb1fca05552c39b7abe95143b2774062f0e10080f4ac0e272103ddc6f",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1930.wav": {
+    "text": "现在是晚上七点三十分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.398,
+    "sha256": "fd7e8ec97fa4d77e36e7da7f93976d6f68473de2efe9501b3a1f40e4baaf2918",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "1945.wav": {
+    "text": "现在是晚上七点四十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.437,
+    "sha256": "8c9648e9c15d4ba69ed6e5e31f8a307a95a95457a45d00e39db067a8575e76ac",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "2000.wav": {
+    "text": "现在是晚上八点整。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 1.866,
+    "sha256": "e3b36f5618324df29d4ebd098fe93af66aaa04abd6dbb2087be1236f9a2daf92",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "2015.wav": {
+    "text": "现在是晚上八点十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.591,
+    "sha256": "20fc36c0fd163cb686e35a15e93f71712d6d8be7dea91acf1e539c04691efd58",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "2030.wav": {
+    "text": "现在是晚上八点三十分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 3.398,
+    "sha256": "96ea2ab0550f4c26b7d6bbfaaadbfe7b2b9a00f4db2d2a2b5d9a2f36b27db071",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "2045.wav": {
+    "text": "现在是晚上八点四十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.612,
+    "sha256": "458a4783914d17a76871b61f7862380f8626a00d15276bea13a03f6c6811af19",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "2100.wav": {
+    "text": "现在是晚上九点整。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 1.831,
+    "sha256": "6d854c01b6e3793e208874b0c662a4107d11e2bbaf05408292880ece5e30cdff",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "2115.wav": {
+    "text": "现在是晚上九点十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.543,
+    "sha256": "264133f2f649a997e09ab119c659704cc0c4534a6b250bb6cfa38001008abea0",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "2130.wav": {
+    "text": "现在是晚上九点三十分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.902,
+    "sha256": "d125e5146dc4cf1f390a50c1ca9b2f4e9334583b77f023ce7c97c927257a64df",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "2145.wav": {
+    "text": "现在是晚上九点四十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.965,
+    "sha256": "e8a54c3a80205e80d68be714eb4cba4b128b8e5e89a701ca4af50aa76620cd18",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "2200.wav": {
+    "text": "现在是晚上十点整。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.409,
+    "sha256": "04e2142464692d0db006fbf701f2984fdca493f71559741dd8b9a6aa22062c46",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "2215.wav": {
+    "text": "现在是晚上十点十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.651,
+    "sha256": "de9a8e383c56e71f76711d8960d3df3a56988f35945efb21b85d14e8263f8a24",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "2230.wav": {
+    "text": "现在是晚上十点三十分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.431,
+    "sha256": "fa49b3091abbf22c780ed1dbb477f1a5baaa8768fe79b9652851db1b27750bdb",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "2245.wav": {
+    "text": "现在是晚上十点四十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 3.009,
+    "sha256": "2965b803bd725126584f960403aedbffc51400fc3e6ee4186daf7efef4656453",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "2300.wav": {
+    "text": "现在是晚上十一点整。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.2,
+    "sha256": "a17da0f21ff04d052d299e7c17436ef6491d94fd88508fbcc9d8812916c2f476",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "2315.wav": {
+    "text": "现在是晚上十一点十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 3.52,
+    "sha256": "caa8ecb32394a27c8c5795f97625955238247be05555638df2ea907b05d83be8",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "2330.wav": {
+    "text": "现在是晚上十一点三十分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 2.76,
+    "sha256": "e65b061253f8bc3fe8278e26258cc58c5653e274b61b5d670e03ba6dcbb4bc50",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  },
+  "2345.wav": {
+    "text": "现在是晚上十一点四十五分。",
+    "voice": "warm",
+    "sample_rate": 24000,
+    "duration": 3.274,
+    "sha256": "46fe5f4d18fef166f17197e8d7aee420bec241ca59220d154219df34134c5b20",
+    "reference_sha256": "c0376fea23d00514dea69b6dd99fcb009cf6ff32560f2e319cf3db5f5e750dff"
+  }
+}

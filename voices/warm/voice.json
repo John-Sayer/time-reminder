@@ -1,0 +1,13 @@
+{
+  "name": "warm",
+  "description": "温暖、柔和的中文女声，语气亲切自然，语速适中，吐字清晰。",
+  "reference_audio": "reference.wav",
+  "reference_text": "现在是上午九点整。",
+  "design_model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "design_language": "Chinese",
+  "design_seed": null,
+  "clone_model": "Qwen3-TTS-12Hz-0.6B-Base",
+  "clone_mode": "voice_clone_prompt (in-context learning with reference text and speech codes)",
+  "postprocess": "trim silence; 5 ms fades; RMS -20 dBFS; peak ceiling -1.5 dBFS; 24 kHz mono 16-bit PCM",
+  "license": "Apache-2.0"
+}
