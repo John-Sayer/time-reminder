@@ -1,0 +1,133 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Tag to package and publish (leave blank for latest v* tag)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  package-and-release:
+    if: github.event.repository.private == false || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Resolve target tag
+        id: meta
+        env:
+          INPUT_TAG: ${{ inputs.tag }}
+        run: |
+          if [ "${GITHUB_EVENT_NAME}" = "push" ]; then
+            TAG="${GITHUB_REF_NAME}"
+          elif [ -n "${INPUT_TAG}" ]; then
+            TAG="${INPUT_TAG}"
+          else
+            TAG="$(git describe --tags --match 'v*' --abbrev=0)"
+          fi
+          case "${TAG}" in
+            v*[!0-9A-Za-z._-]*)
+              echo "Invalid tag format: ${TAG}" >&2
+              exit 1
+              ;;
+            v*) ;;
+            *)
+              echo "Tag must start with v: ${TAG}" >&2
+              exit 1
+              ;;
+          esac
+          git checkout "refs/tags/${TAG}"
+          echo "tag=${TAG}" >> "${GITHUB_OUTPUT}"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Verify code and voice pack
+        run: |
+          python -m py_compile time_reminder.pyw tools/design_voice.py tools/generate_voices.py tools/check_repo.py
+          python tools/check_repo.py
+          python - <<'PY'
+          import hashlib, json, os, wave
+
+          root = os.path.join("voices", "warm")
+          with open(os.path.join(root, "manifest.json"), encoding="utf-8") as f:
+              manifest = json.load(f)
+          with open(os.path.join(root, "reference.wav"), "rb") as f:
+              ref_sha = hashlib.sha256(f.read()).hexdigest()
+
+          wavs = sorted(fn for fn in os.listdir(root) if fn.endswith(".wav") and fn != "reference.wav")
+          assert len(wavs) == 96 and len(manifest) == 96, (len(wavs), len(manifest))
+          for name, meta in manifest.items():
+              path = os.path.join(root, name)
+              with open(path, "rb") as f:
+                  assert hashlib.sha256(f.read()).hexdigest() == meta["sha256"], name
+              assert meta["reference_sha256"] == ref_sha, name
+              with wave.open(path, "rb") as wf:
+                  assert (wf.getnchannels(), wf.getsampwidth(), wf.getframerate()) == (1, 2, 24000), name
+          print("Verified 96 WAV clips and manifest hashes.")
+          PY
+
+      - name: Build Windows runtime archive
+        env:
+          TAG: ${{ steps.meta.outputs.tag }}
+        run: |
+          python - <<'PY'
+          import hashlib, os, zipfile
+
+          tag = os.environ["TAG"]
+          out_dir = os.path.join(os.environ["RUNNER_TEMP"], "dist")
+          os.makedirs(out_dir, exist_ok=True)
+          prefix = f"time-reminder-{tag}"
+          zip_name = f"{prefix}-windows.zip"
+          zip_path = os.path.join(out_dir, zip_name)
+
+          files = [
+              "time_reminder.pyw",
+              "README.md",
+              "README.zh.md",
+              "LICENSE",
+              "NOTICE",
+              "CHANGELOG.md",
+              "docs/VOICE.md",
+              "docs/VOICE.zh.md",
+          ]
+          for fn in sorted(os.listdir(os.path.join("voices", "warm"))):
+              files.append(f"voices/warm/{fn}")
+
+          with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=6) as zf:
+              for rel in files:
+                  zf.write(rel, arcname=f"{prefix}/{rel}")
+
+          with open(zip_path, "rb") as f:
+              digest = hashlib.sha256(f.read()).hexdigest()
+          with open(os.path.join(out_dir, "SHA256SUMS.txt"), "w", encoding="utf-8", newline="\n") as f:
+              f.write(f"{digest}  {zip_name}\n")
+          print(f"Built {zip_name} ({os.path.getsize(zip_path)} bytes, sha256={digest})")
+          PY
+
+      - name: Publish GitHub Release assets
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ steps.meta.outputs.tag }}
+        run: |
+          DIST="${RUNNER_TEMP}/dist"
+          ZIP="${DIST}/time-reminder-${TAG}-windows.zip"
+          SUMS="${DIST}/SHA256SUMS.txt"
+          if gh release view "${TAG}" >/dev/null 2>&1; then
+            gh release upload "${TAG}" "${ZIP}" "${SUMS}" --clobber
+          else
+            gh release create "${TAG}" "${ZIP}" "${SUMS}" --title "${TAG}" --generate-notes
+          fi
